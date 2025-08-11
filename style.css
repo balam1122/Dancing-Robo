@@ -1,0 +1,89 @@
+.robot {
+  width: 120px;
+  margin: 80px auto;
+  position: relative;
+  animation: dance 1s infinite alternate;
+}
+@keyframes dance {
+  0% { transform: rotate(-10deg) translateY(0); }
+  100% { transform: rotate(10deg) translateY(-20px); }
+}
+.robot-head {
+  width: 80px;
+  height: 60px;
+  background: #b0bec5;
+  border-radius: 15px 15px 10px 10px;
+  position: relative;
+  margin: 0 auto;
+  top: 0;
+}
+.robot-eye {
+  width: 14px;
+  height: 14px;
+  background: #a40a1a;
+  border-radius: 50%;
+  position: absolute;
+  top: 18px;
+}
+.robot-eye.left { left: 18px; }
+.robot-eye.right { right: 18px; }
+.robot-mouth {
+  width: 30px;
+  height: 8px;
+  background: #78909c;
+  border-radius: 0 0 8px 8px;
+  position: absolute;
+  bottom: 10px;
+  left: 25px;
+}
+.robot-body {
+  width: 60px;
+  height: 60px;
+  background: #90caf9;
+  border-radius: 10px;
+  margin: 0 auto;
+  position: relative;
+  top: -5px;
+}
+.robot-arm {
+  width: 16px;
+  height: 50px;
+  background: #b0bec5;
+  position: absolute;
+  top: 50px;
+  border-radius: 10px;
+  transform-origin: top center;
+  animation: arm-move 1s infinite alternate;
+}
+.robot-arm.left {
+  left: -20px;
+  animation-delay: 0s;
+}
+.robot-arm.right {
+  right: -20px;
+  animation-delay: 0.5s;
+}
+@keyframes arm-move {
+  0% { transform: rotate(-30deg); }
+  100% { transform: rotate(30deg); }
+}
+.robot-leg {
+  width: 16px;
+  height: 50px;
+  background: #78909c;
+  position: absolute;
+  top: 110px;
+  border-radius: 10px;
+  animation: leg-move 1s infinite alternate;
+}
+.robot-leg.left {
+  left: 20px;
+  animation-delay: 0.5s;
+}
+.robot-leg.right {
+  right: 20px;
+  animation-delay: 0s;
+}
+@keyframes leg-move {
+  0% { transform: rotate(20deg); }
+  100% { transform: rotate(-20deg); }
